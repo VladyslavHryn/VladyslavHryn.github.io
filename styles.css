@@ -1,8 +1,5 @@
-/* ============================================================
-   Vladyslav Hryn — Portfolio · "The Board"
-   Control-room ops aesthetic. Amber signal on near-black.
-   Hand-coded, no framework.
-   ============================================================ */
+/* Vladyslav Hryn — Portfolio
+   Amber on dark. */
 
 /* ---------- Tokens ---------- */
 :root {
@@ -45,7 +42,7 @@ body {
   overflow-x: hidden;
 }
 
-/* Ambient control-room grain + faint topo, echoing Trailback's map ground */
+/* Background gradient */
 body::before {
   content: '';
   position: fixed; inset: 0; z-index: -1; pointer-events: none;
