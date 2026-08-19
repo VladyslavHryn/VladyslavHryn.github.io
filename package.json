@@ -1,0 +1,15 @@
+{
+  "name": "portfoilio",
+  "version": "1.0.0",
+  "description": "A single-page portfolio / business-card site. Pure HTML, CSS and vanilla JS — **no build step, no dependencies, no framework.** Just open it or drop it on any static host.",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "sharp": "^0.35.3"
+  }
+}
