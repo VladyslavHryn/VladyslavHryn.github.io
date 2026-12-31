@@ -1,318 +1,102 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uk">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Vladyslav Hryn — Full-Stack Developer</title>
-  <meta name="description" content="Vladyslav Hryn — full-stack developer in Kyiv. FieldFlow, Trailback, JobHunter UA. TypeScript · Python · React · Node.js." />
-  <meta name="author" content="Vladyslav Hryn" />
-
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Vladyslav Hryn — Full-Stack Developer" />
-  <meta property="og:description" content="Full-stack developer in Kyiv. FieldFlow · Trailback · JobHunter UA." />
-  <meta property="og:url" content="https://vladyslavhryn.github.io/" />
-  <meta name="theme-color" content="#0c0d0f" />
-
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='14' fill='%230c0d0f'/%3E%3Cpath d='M20 24h60v10H20zM20 45h60v10H20zM20 66h38v10H20z' fill='%23f0a417'/%3E%3C/svg%3E" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vladyslav Hryn — Web Developer</title>
+  <meta name="description" content="Vladyslav Hryn, junior-розробник із Києва. Шукаю роботу. Проєкти та контакти.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232f62ff'/%3E%3Cpath d='M14 18l18 30 18-30' fill='none' stroke='white' stroke-width='8'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-
-  <!-- Top bar -->
-  <header class="topbar" id="topbar">
-    <div class="wrap topbar__inner">
-      <a href="#top" class="ident">
-        <span class="ident__mark" aria-hidden="true"><i></i><i></i><i></i></span>
-        <span class="ident__name">Vladyslav&nbsp;Hryn</span>
-        <span class="ident__role">Full-stack dev</span>
-      </a>
-
-      <nav class="topbar__nav" aria-label="Primary">
-        <a href="#board">Board</a>
-        <a href="#profile">Profile</a>
-        <a href="#stack">Stack</a>
-        <a href="#signal">Contact</a>
-      </nav>
-
-      <div class="topbar__right">
-        <span class="clock" id="clock" aria-hidden="true">--:--</span>
-        <a href="https://github.com/VladyslavHryn" target="_blank" rel="noopener" class="ln">GitHub</a>
-      </div>
-
-      <button id="menuToggle" class="menu-toggle" aria-label="Open menu" aria-expanded="false">
-        <span></span><span></span>
-      </button>
-    </div>
+  <header class="top" id="top">
+    <a class="logo" href="#top" aria-label="Vladyslav Hryn"><svg viewBox="0 0 64 40" aria-hidden="true"><path d="M4 6l14 28L32 6"/><path d="M38 34V6M60 34V6M38 20h22"/></svg></a>
+    <nav><a href="#works"><span lang="uk">Проєкти</span><span lang="en">Work</span></a><a href="#about"><span lang="uk">Про мене</span><span lang="en">About</span></a><a href="#job"><span lang="uk">Робота</span><span lang="en">Job</span></a><a href="#contact"><span lang="uk">Контакти</span><span lang="en">Contact</span></a></nav>
+    <button class="lang" type="button" id="lang">EN</button>
+    <a class="btn" href="mailto:hrynvladyslav07@gmail.com"><span lang="uk">Написати мені</span><span lang="en">Contact me</span> <svg class="ar" viewBox="0 0 16 16" aria-hidden="true"><path d="M14 2L2 7l4.5 2L14 2 8 10.500 11 14z"/></svg></a>
   </header>
 
-  <main id="main">
-    <span id="top"></span>
-
-    <!-- Hero -->
-    <section class="hero">
-      <div class="wrap">
-        <div class="hero__meta">
-          <span class="tag tag--live"><i class="beacon" aria-hidden="true"></i>On shift · Kyiv, UA</span>
-          <span class="tag">Open to work</span>
-        </div>
-
-        <h1 class="hero__head">
-          I build full-stack products.<br />
-          <span class="mark">FieldFlow was the first.</span>
-        </h1>
-
-        <p class="hero__sub">
-          Software Engineering student at KSE, full-stack dev in Kyiv. I build things end-to-end —
-          a CRM for HVAC crews, a location history map, a job aggregator that
-          scores vacancies. Trailback and JobHunter UA have live demos.
-        </p>
-
-        <div class="hero__actions">
-          <a href="#board" class="btn btn--go">See the board</a>
-          <a href="https://www.linkedin.com/in/vladyslavhryn25/" target="_blank" rel="noopener" class="btn btn--line">LinkedIn</a>
-        </div>
-
-        <!-- Manifest strip -->
-        <dl class="manifest" aria-label="At a glance">
-          <div class="manifest__cell">
-            <dt>Flagship</dt>
-            <dd>FieldFlow</dd>
-            <span class="manifest__note">paused, currently offline</span>
-          </div>
-          <div class="manifest__cell">
-            <dt>Core stack</dt>
-            <dd>TS · Python · React</dd>
-            <span class="manifest__note">Node.js on the back</span>
-          </div>
-          <div class="manifest__cell">
-            <dt>Base</dt>
-            <dd>Kyiv School of&nbsp;Economics</dd>
-            <span class="manifest__note">Software Engineering</span>
-          </div>
-        </dl>
+  <main>
+    <section class="hero wrap">
+      <a class="who" href="#about"><i aria-hidden="true">VH</i><span><b>Vladyslav Hryn</b><small>Web &amp; Software Developer</small></span></a>
+      <h1><span lang="uk">Портфоліо</span><span lang="en">Portfolio</span><sup>2027</sup><br>Web &amp; Software Dev<span class="cursor" aria-hidden="true">Vlad</span></h1>
+      <p class="row"><span><span lang="uk">Шукаю роботу junior-розробника</span><span lang="en">Looking for a junior developer job</span></span><a href="#works"><span lang="uk">Дивитися роботи</span><span lang="en">See the work</span> ↓</a></p>
+      <div class="stage">
+        <canvas id="waves" aria-hidden="true"></canvas>
+        <svg viewBox="0 0 64 40" aria-hidden="true"><path d="M4 6l14 28L32 6"/><path d="M38 34V6M60 34V6M38 20h22"/></svg>
+        <span>Vladyslav Hryn / Portfolio ’27</span>
+        <button type="button" id="pause" aria-label="Pause animation">❚❚</button>
       </div>
     </section>
 
-    <!-- Projects -->
-    <section id="board" class="section">
-      <div class="wrap">
-        <div class="section__head">
-          <span class="section__label">The board</span>
-          <h2 class="section__title">Projects</h2>
-          <p class="section__note">Real stuff, open source where possible.</p>
-        </div>
-
-        <!-- FieldFlow -->
-        <article class="docket docket--lead">
-          <header class="docket__bar">
-            <span class="docket__id">FF-01</span>
-            <h3 class="docket__name">FieldFlow</h3>
-            <span class="tag">Paused · offline</span>
-          </header>
-
-          <div class="docket__body">
-            <div class="docket__brief">
-              <p class="docket__line">CRM for field-service crews. Turns a customer call into a dispatched work-order, routes it to the technician's Telegram bot, tracks van inventory, and closes the visit with a signed PDF act — photos included.</p>
-              <p class="docket__line docket__line--dim">Its own homepage promise is «порядок замість хаосу» — order instead of chaos. Built for HVAC, solar (PV) and generator-repair teams; keeps working offline on site.</p>
-
-              <ul class="specs" aria-label="What's inside">
-                <li>Dispatch board &amp; technician calendar</li>
-                <li>Telegram bot for the field crew</li>
-                <li>PDF work-act with photo &amp; e-signature</li>
-                <li>Per-vehicle inventory · client history</li>
-                <li>Roles &amp; access control · offline-first</li>
-              </ul>
-
-              <div class="chips">
-                <span>SaaS</span><span>Field service</span><span>Telegram Bot API</span><span>PDF / e-sign</span><span>Offline-first</span><span>RBAC</span>
-              </div>
-            </div>
-
-            <figure class="docket__shot">
-              <img src="assets/fieldflow.jpg" width="1600" height="1000" loading="lazy" decoding="async"
-                     alt="FieldFlow landing page in Ukrainian with a dark dispatch dashboard preview: job queue counters, technician load timeline, and jobs needing attention." />
-              <figcaption>Landing page, captured while it was online</figcaption>
-            </figure>
-          </div>
+    <section class="wrap block" id="works">
+      <div class="head"><h2><span lang="uk">Останні роботи</span><span lang="en">Latest work</span></h2><a href="https://github.com/VladyslavHryn">GitHub ↗</a></div>
+      <div class="tabs" id="filters"><button type="button" data-filter="all" aria-pressed="true"><span lang="uk">Усі</span><span lang="en">All</span></button><button type="button" data-filter="site" aria-pressed="false"><span lang="uk">Сайти</span><span lang="en">Websites</span></button><button type="button" data-filter="app" aria-pressed="false"><span lang="uk">Застосунки</span><span lang="en">Apps</span></button><button type="button" data-filter="game" aria-pressed="false"><span lang="uk">Ігри</span><span lang="en">Games</span></button></div>
+      <div class="works">
+        <article class="work" data-cat="app">
+          <button class="shot" type="button" data-shots="assets/jobradar.png" style="--bg:#dfe7ff" aria-label="JobRadar: screenshot"><img src="assets/jobradar.png" alt="JobRadar screenshot"></button>
+          <h3>JobRadar</h3>
+          <p class="tag">Python · Playwright · AI</p>
+          <p><span lang="uk">Шукає вакансії та сам надсилає відгуки.</span><span lang="en">Finds jobs and sends the applications for you.</span></p>
+          <a class="go" href="https://github.com/VladyslavHryn/JobRadar">GitHub ↗</a>
         </article>
-
-        <!-- Trailback -->
-        <article class="docket">
-          <header class="docket__bar">
-            <span class="docket__id">TB-02</span>
-            <h3 class="docket__name">Trailback</h3>
-            <span class="tag">TypeScript · React</span>
-          </header>
-          <div class="docket__body docket__body--flip">
-            <figure class="docket__shot">
-              <a href="https://trailback.hrynvladyslav07.workers.dev/" target="_blank" rel="noopener" aria-label="Open Trailback demo">
-                <img src="assets/trailback.jpg" width="1600" height="1000" loading="lazy" decoding="async"
-                     alt="Trailback landing page: dark map with a glowing amber route between labelled Home and Work stops, over a Ukrainian headline about seeing your whole location history on one map." />
-              </a>
-              <figcaption>trailback…workers.dev — captured live</figcaption>
-            </figure>
-            <div class="docket__brief">
-              <p class="docket__line">Turns your Google Takeout location export into one interactive map — showing the habits and vanished places Google's own Timeline won't surface: visit clusters, distances, time patterns.</p>
-              <p class="docket__line docket__line--dim">Parsing runs entirely in the browser on Web Workers, so a multi-year export never blocks the UI and the file itself never leaves your device.</p>
-              <ul class="specs" aria-label="What's inside">
-                <li>Local, privacy-first parsing (nothing uploaded)</li>
-                <li>Clustering, distance &amp; time-pattern engine</li>
-                <li>Leaflet heatmap · OpenStreetMap tiles</li>
-                <li>Handles both Records.json &amp; Timeline.json</li>
-              </ul>
-              <div class="chips">
-                <span>React</span><span>Vite</span><span>Leaflet</span><span>Web Workers</span><span>Tailwind</span>
-              </div>
-              <div class="docket__links">
-                <a href="https://trailback.hrynvladyslav07.workers.dev/" target="_blank" rel="noopener">Live demo →</a>
-                <a href="https://github.com/VladyslavHryn/Trailback" target="_blank" rel="noopener">Source ↗</a>
-              </div>
-            </div>
-          </div>
+        <article class="work" data-cat="site">
+          <button class="shot" type="button" data-shots="assets/trailback.jpg" style="--bg:#f6e7c8" aria-label="Trailback: screenshot"><img src="assets/trailback.jpg" alt="Trailback screenshot"></button>
+          <h3>Trailback</h3>
+          <p class="tag">Web app · React · Leaflet</p>
+          <p><span lang="uk">Карта всіх ваших переміщень із Google Takeout.</span><span lang="en">Your Google Takeout location history as a map.</span></p>
+          <a class="go" href="https://trailback.hrynvladyslav07.workers.dev/"><span lang="uk">Відкрити демо</span><span lang="en">Open demo</span> ↗</a>
         </article>
-
-        <!-- JobHunter UA -->
-        <article class="docket">
-          <header class="docket__bar">
-            <span class="docket__id">JH-03</span>
-            <h3 class="docket__name">JobHunter UA</h3>
-            <span class="tag">Node.js · React</span>
-          </header>
-          <div class="docket__body">
-            <div class="docket__brief">
-              <p class="docket__line">Upload a PDF résumé; it searches Work.ua, Jooble, Robota.ua and DOU at once, then ranks every vacancy on a 0–100 relevance scale.</p>
-              <p class="docket__line docket__line--dim">NLP résumé parsing against a 200-term dictionary, one purpose-built scraper adapter per site, and a weighted scoring engine — skills 45%, title 25%, experience 20%, location 10% — with penalties for level mismatch.</p>
-              <ul class="specs" aria-label="What's inside">
-                <li>PDF résumé parsing (title, experience, skills)</li>
-                <li>Modular scraper per platform (REST / HTML / XHR)</li>
-                <li>Weighted 100-point relevance scoring</li>
-                <li>Clean adapter architecture — new site = one file</li>
-              </ul>
-              <div class="chips">
-                <span>Node.js</span><span>Express</span><span>React</span><span>Vite</span><span>NLP</span><span>Scrapers</span>
-              </div>
-              <div class="docket__links">
-                <a href="https://jobhunter-frontend-fki6.onrender.com/" target="_blank" rel="noopener">Live demo →</a>
-                <a href="https://github.com/VladyslavHryn/JobHunter-UA" target="_blank" rel="noopener">Source ↗</a>
-              </div>
-            </div>
-            <figure class="docket__shot">
-              <a href="https://jobhunter-frontend-fki6.onrender.com/" target="_blank" rel="noopener" aria-label="Open JobHunter UA demo">
-                <img src="assets/jobhunter.jpg" width="1600" height="1000" loading="lazy" decoding="async"
-                     alt="JobHunter UA app: a dark résumé-upload screen with a PDF drop zone and a search form for job title, city and skills." />
-              </a>
-              <figcaption>jobhunter…onrender.com — captured live</figcaption>
-            </figure>
-          </div>
+        <article class="work" data-cat="app">
+          <button class="shot" type="button" data-shots="assets/fieldflow.jpg" style="--bg:#ffdccb" aria-label="FieldFlow: screenshot"><img src="assets/fieldflow.jpg" alt="FieldFlow screenshot"></button>
+          <h3>FieldFlow</h3>
+          <p class="tag">CRM · Telegram bot</p>
+          <p><span lang="uk">CRM для виїзних бригад. Проєкт на паузі, зараз офлайн.</span><span lang="en">CRM for field-service crews. Paused and currently offline.</span></p>
+          
         </article>
-
-        <!-- Smaller projects -->
-        <div class="minigrid">
-          <article class="mini">
-            <header class="mini__bar">
-              <span class="docket__id">IX-04</span>
-              <span class="tag tag--team">Team build</span>
-            </header>
-            <h3 class="mini__name">Drone Tax Admin</h3>
-            <p class="mini__desc">Int20H hackathon build with the Overflow team: an admin dashboard that computes composite NY sales tax (state + county + city + MCTD) fully offline via bounding-box lookups — 11,000 rows in under 3 seconds, zero external API calls.</p>
-            <div class="chips">
-              <span>React 19</span><span>Express 5</span><span>SQLite</span><span>Leaflet</span>
-            </div>
-            <div class="docket__links">
-              <a href="https://github.com/KyrRt1n/Int20H_OverFlow" target="_blank" rel="noopener">Source ↗</a>
-            </div>
-          </article>
-
-          <article class="mini">
-            <header class="mini__bar">
-              <span class="docket__id">BF-05</span>
-              <span class="tag tag--study">Study</span>
-            </header>
-            <h3 class="mini__name">Bellman-Ford Analysis</h3>
-            <p class="mini__desc">The CS-fundamentals bench: a Python implementation and empirical analysis of the Bellman-Ford shortest-path algorithm — negative-weight edges, complexity, runtime behaviour.</p>
-            <div class="chips">
-              <span>Python</span><span>Algorithms</span><span>Graphs</span>
-            </div>
-            <div class="docket__links">
-              <a href="https://github.com/VladyslavHryn/BellmanFordAnalysis" target="_blank" rel="noopener">Source ↗</a>
-            </div>
-          </article>
-        </div>
-
-        <p class="board__foot">Full log at <a href="https://github.com/VladyslavHryn" target="_blank" rel="noopener">github.com/VladyslavHryn</a></p>
+        <article class="work" data-cat="game">
+          <button class="shot" type="button" data-shots="assets/hullborn.jpg,assets/hullborn-2.jpg,assets/hullborn-3.jpg" style="--bg:#cfeee9" aria-label="HULLBORN: screenshot"><img src="assets/hullborn.jpg" alt="HULLBORN screenshot"></button>
+          <h3>HULLBORN</h3>
+          <p class="tag">Game · Unity · C#</p>
+          <p><span lang="uk">Підводний roguelite з босами.</span><span lang="en">An underwater roguelite with bosses.</span></p>
+          
+        </article>
       </div>
     </section>
 
-    <!-- Profile -->
-    <section id="profile" class="section section--split">
-      <div class="wrap grid-split">
-        <div class="section__head section__head--tight">
-          <span class="section__label">Profile</span>
-          <h2 class="section__title">About me</h2>
-        </div>
-        <div class="prose">
-          <p>I got into this by building FieldFlow — a CRM that dispatches work orders to HVAC crews via Telegram. That's how I figured out what I like: taking messy real-world stuff and making it work on a phone screen.</p>
-          <p>I write both sides — React on the front, Node.js on the back. I care that the next person can read my code, and I care that the product works offline in a basement with no signal.</p>
-          <p><strong>FieldFlow</strong> is paused and currently offline. Looking for an internship or junior role where I ship, not just learn.</p>
-        </div>
+    <section class="wrap block about" id="about">
+      <div>
+        <p class="big"><span lang="uk">Мене звати Владислав. Я <em>веброзробник</em> із Києва.</span><span lang="en">My name is Vladyslav. I am a <em>web developer</em> from Kyiv.</span></p>
+        <p><span lang="uk">Працюю веброзробником у Luxeo та вчуся на інженерії програмного забезпечення в KSE. Роблю сайти, вебзастосунки, Telegram-ботів та інструменти, які прибирають ручну роботу.</span><span lang="en">I work as a web developer at Luxeo and study Software Engineering at KSE. I build websites, web apps, Telegram bots and tools that remove manual work.</span></p>
+        <p class="actions"><a class="btn" href="https://github.com/VladyslavHryn">GitHub</a><a class="btn btn--soft" href="https://www.linkedin.com/in/vladyslavhryn25/">LinkedIn</a></p>
       </div>
+      <ul class="stack"><li>TypeScript</li><li>Python</li><li>C#</li><li>React</li><li>Node.js</li><li>FastAPI</li><li>PostgreSQL</li><li>SQLite</li><li>Playwright</li><li>Docker</li><li>Unity</li><li>Git</li></ul>
     </section>
-
-    <!-- Stack -->
-    <section id="stack" class="section">
-      <div class="wrap">
-        <div class="section__head">
-          <span class="section__label">Stack</span>
-          <h2 class="section__title">What I use</h2>
-        </div>
-        <div class="racks">
-          <div class="rack">
-            <span class="rack__h">Languages</span>
-            <ul><li>TypeScript</li><li>Python</li><li>JavaScript</li><li>C#</li><li>SQL</li></ul>
-          </div>
-          <div class="rack">
-            <span class="rack__h">Frontend</span>
-            <ul><li>React</li><li>Vite</li><li>Tailwind CSS</li><li>Leaflet</li><li>HTML / CSS</li></ul>
-          </div>
-          <div class="rack">
-            <span class="rack__h">Backend</span>
-            <ul><li>Node.js</li><li>Express</li><li>REST APIs</li><li>SQLite</li><li>Web scraping</li></ul>
-          </div>
-          <div class="rack">
-            <span class="rack__h">In practice</span>
-            <ul><li>Full-stack architecture</li><li>Telegram bots</li><li>NLP basics</li><li>Web Workers</li><li>Git</li></ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact -->
-    <section id="signal" class="section section--signal">
-      <div class="wrap">
-        <span class="section__label section__label--center">Contact</span>
-        <h2 class="signal__title">Let's talk</h2>
-        <p class="signal__sub">Internships, junior full-stack roles, collaborations. Best way to reach me — LinkedIn.</p>
-        <div class="signal__actions">
-          <a class="btn btn--go" href="https://www.linkedin.com/in/vladyslavhryn25/" target="_blank" rel="noopener">LinkedIn</a>
-          <a class="btn btn--line" href="https://github.com/VladyslavHryn" target="_blank" rel="noopener">GitHub</a>
-        </div>
-      </div>
+    <section class="wrap block faq" id="job">
+      <h2><span lang="uk">Яку роботу шукаю</span><span lang="en">What I am looking for</span></h2>
+      <dl>
+        <dt><span lang="uk">Позиції</span><span lang="en">Roles</span></dt><dd><span lang="uk">Junior або стажер: frontend, backend, fullstack</span><span lang="en">Junior or intern: frontend, backend, full-stack</span></dd>
+        <dt><span lang="uk">Формат</span><span lang="en">Format</span></dt><dd><span lang="uk">Віддалено</span><span lang="en">Remote</span></dd>
+        <dt><span lang="uk">Зараз</span><span lang="en">Now</span></dt><dd><span lang="uk">Веброзробник у Luxeo, студент інженерії програмного забезпечення в KSE</span><span lang="en">Web developer at Luxeo, Software Engineering student at KSE</span></dd>
+        <dt><span lang="uk">Що вмію показати</span><span lang="en">What I can show</span></dt><dd><span lang="uk">Власні проєкти вище: код на GitHub і демо</span><span lang="en">My own projects above: code on GitHub and a demo</span></dd>
+      </dl>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="wrap footer__inner">
-      <span class="footer__id"><i></i><i></i><i></i> Vladyslav Hryn · <span id="year"></span></span>
-      <span class="footer__note">Kyiv, UA</span>
-    </div>
+  <footer class="wrap" id="contact">
+    <div class="foot-head"><svg viewBox="0 0 64 40" aria-hidden="true"><path d="M4 6l14 28L32 6"/><path d="M38 34V6M60 34V6M38 20h22"/></svg><p><b>Vladyslav Hryn</b><br>Web &amp; Software Dev</p><time id="clock"></time></div>
+    <p class="foot-links"><a href="mailto:hrynvladyslav07@gmail.com">hrynvladyslav07@gmail.com</a><a href="https://github.com/VladyslavHryn">GitHub</a><a href="https://www.linkedin.com/in/vladyslavhryn25/">LinkedIn</a></p>
+    <p class="foot-end"><span>© 2026 Vladyslav Hryn</span><a href="#top"><span lang="uk">Нагору</span><span lang="en">Back to top</span> ↑</a></p>
   </footer>
 
+  <dialog id="viewer" aria-label="Screenshot">
+    <img alt="">
+    <div><button type="button" data-step="-1">←</button><button type="button" data-step="1">→</button><button type="button" data-close>✕</button></div>
+  </dialog>
   <script src="script.js"></script>
 </body>
 </html>
