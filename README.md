@@ -8,6 +8,8 @@ Single-page portfolio. Static HTML + CSS + vanilla JS, no build step.
 
 ## Projects
 
+- **JobRadar** — finds and sends job applications · [source](https://github.com/VladyslavHryn/JobRadar)
+- **HULLBORN** — underwater roguelite in Unity
 - **FieldFlow** — CRM for field-service crews (paused, currently offline)
 - **Trailback** — Google Takeout location visualizer · [demo](https://trailback.hrynvladyslav07.workers.dev/) · [source](https://github.com/VladyslavHryn/Trailback)
 - **JobHunter UA** — job aggregator with relevance scoring · [demo](https://jobhunter-frontend-fki6.onrender.com/) · [source](https://github.com/VladyslavHryn/JobHunter-UA)
